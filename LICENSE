@@ -1,8 +1,15 @@
 Copyright (c) 2026 Jeremie Thircuir. All rights reserved.
 
-Second Breath and all files in this repository are the property of Jeremie Thircuir.
+The code and design of Second Breath are the property of Jeremie Thircuir.
 No permission is granted to copy, modify, distribute, publish, sublicense or
-use this software or its content for any purpose without prior written consent
-from the copyright holder.
+use them for any purpose without prior written consent from the copyright
+holder.
 
-Third-party libraries and fonts loaded by the page remain under their own licenses.
+This does not cover the 3D scans in the scans/ folder. They come from third
+parties and keep their own licenses, listed file by file in README.md. The
+files marked CC BY-NC-SA 4.0 there are adapted from Scan the World and are
+shared under that same license:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Third-party libraries and fonts loaded by the page remain under their own
+licenses.
